@@ -1,2 +1,2 @@
 # Used_Car_Price_Prediction
-Predicting used car selling prices with linear regression and feature engineering.
+This project uses linear regression to predict used car selling prices. The notebook includes exploratory data analysis, polynomial and interaction features and model evaluation using MAE , RMSE and R**2.
